@@ -17,7 +17,7 @@ function validate(line: string): void {
     throw new Error(`line must be 1-139 characters, got ${charCount}`);
   }
   if (line.includes("\n") || line.includes("\r")) {
-    throw new Error("line must be a single line with no newline characters");
+    throw new Error("the fridge grumbles in one line only: no newline characters allowed");
   }
 }
 

@@ -14,7 +14,7 @@ const LINE: string =
 function validate(line: string): void {
   const charCount = [...line].length;
   if (charCount < 1 || charCount > 139) {
-    throw new Error(`line must be 1-139 characters, got ${charCount}`);
+    throw new Error(`the fridge grumble must be 1-139 characters (the single judged line, trailing newline excluded), got ${charCount}`);
   }
   if (line.includes("\n") || line.includes("\r")) {
     throw new Error("the fridge grumbles in one line only: no newline characters allowed");
